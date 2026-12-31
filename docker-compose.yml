@@ -1,0 +1,7 @@
+services:
+  first30:
+    build: .
+    ports: ["8000:8000"]
+    environment: { DATABASE_PATH: /data/first30.db }
+    volumes: ["first30-data:/data"]
+volumes: { first30-data: {} }

@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: first30-uae
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_PATH
+        value: /tmp/first30.db
